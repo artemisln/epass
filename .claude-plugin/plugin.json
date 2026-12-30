@@ -1,0 +1,11 @@
+{
+  "name": "epass",
+  "displayName": "e-PASS application",
+  "version": "0.1.0",
+  "description": "Apply for an e-PASS toll device from Nea Attiki Odos (Greece) without the paperwork: Claude finds or takes your documents, checks them and fills in the online form. You press submit.",
+  "author": { "name": "Artemis Leonardou", "url": "https://github.com/artemisln" },
+  "homepage": "https://github.com/artemisln/epass",
+  "repository": "https://github.com/artemisln/epass",
+  "license": "MIT",
+  "keywords": ["e-pass", "epass", "greece", "tolls", "attiki-odos", "forms", "browser"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "epass-gr",
+  "description": "Apply for a Greek e-PASS toll device with Claude",
+  "owner": { "name": "Artemis Leonardou", "url": "https://github.com/artemisln" },
+  "plugins": [
+    {
+      "name": "epass",
+      "source": "./",
+      "description": "Apply for an e-PASS toll device from Nea Attiki Odos: documents, online form, contract and first top-up.",
+      "category": "productivity"
+    }
+  ]
+}
